@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build files
+build/
+dist/
+*.exe
+*.dll
+*.pkg
+
+# OS
+.DS_Store
