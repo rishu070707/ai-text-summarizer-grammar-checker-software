@@ -1,116 +1,31 @@
+# 🧠 AI Text Summarizer & Grammar Checker
+<div align="center">
+
+### _Offline Windows Desktop Application_
+
+[![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)](#)
+[![Mode](https://img.shields.io/badge/Mode-Offline-success.svg)](#)
+[![Release](https://img.shields.io/github/v/release/rishu070707/ai-text-summarizer-grammar-checker-software)](https://github.com/rishu070707/ai-text-summarizer-grammar-checker-software/releases)
+
+An **offline AI-powered desktop software** that helps you  
+✔ correct grammar  
+✔ improve sentence clarity  
+✔ summarize long text instantly  
+
+No internet. No API keys. No Python installation required.
 
 ---
 
-</div>
+## ⬇️ Download (Windows)
 
----
+### 🎯 Ready-to-use `.exe` file
 
-## ✨ Features
+<p align="center">
+  <a href="https://github.com/rishu070707/ai-text-summarizer-grammar-checker-software/releases/download/1.0/app.exe">
+    <img src="https://img.shields.io/badge/⬇️%20Download-app.exe-success?style=for-the-badge&logo=windows&logoColor=white" />
+  </a>
+</p>
 
-<table>
-<tr>
-<td width="50%">
-
-### ✍️ Grammar Correction
-- Fixes grammatical mistakes
-- Improves sentence clarity
-- Enhances readability
-- Works fully offline
-
-</td>
-<td width="50%">
-
-### 📝 Text Summarization
-- Converts long text into short summaries
-- Retains key points
-- Fast & accurate processing
-- No data sent to cloud
-
-</td>
-</tr>
-</table>
-
----
-
-## 🖥️ User Interface (Tinker UI)
-
-- Simple & clean desktop interface
-- Text input area
-- One-click **Grammar Check**
-- One-click **Summarize**
-- Output displayed instantly
-- Beginner-friendly design
-
----
-
-## 🚀 How to Use
-
-1. Download `app.exe` from Releases
-2. Double-click to open
-3. Paste your text
-4. Click **Grammar Check** or **Summarize**
-5. Copy the improved text
-
-_No installation required._
-
----
-
-## ⚙️ System Requirements
-
-### For Executable (Recommended)
-- Windows 10 / 11 (64-bit)
-- Minimum 4 GB RAM
-- No internet required
-
-### For Source Code (Optional)
-- Python 3.8+
-- Windows / Linux / macOS
-
----
-
-## 🧑‍💻 Built With
-
-- Python
-- Tinker (GUI)
-- Offline NLP Models
-
----
-
-## 📌 Use Cases
-
-- Students
-- Content writers
-- Bloggers
-- Resume improvement
-- Offline environments
-- Privacy-focused users
-
----
-
-## 🔒 Privacy First
-
-✔ Works completely offline  
-✔ No data collection  
-✔ No cloud APIs  
-✔ No tracking  
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## ⭐ Support
-
-If you like this project:
-- ⭐ Star the repository
-- 📥 Download the release
-- 🧑‍💻 Share feedback
-
----
-
-**Author:** Rishabh  
-**Project Type:** Desktop AI Software  
-**Status:** Actively Maintained
+**Direct Download Link:**
+```text
+https://github.com/rishu070707/ai-text-summarizer-grammar-checker-software/releases/download/1.0/app.exe
